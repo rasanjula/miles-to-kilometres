@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MilesToKilometres</string>
+
+    <string name="title_miles_to_km">Miles to kilometers</string>
+    <string name="label_miles">Miles</string>
+    <string name="result_kilometers">Kilometers: %1$.2f</string>
+</resources>
